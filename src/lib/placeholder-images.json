@@ -9,25 +9,25 @@
     {
       "id": "valentine-gallery-1",
       "description": "A placeholder image for the valentine's gallery.",
-      "imageUrl": "/photo2.jfif",
+      "imageUrl": "/photoz2.jpg",
       "imageHint": "couple silhouette"
     },
     {
       "id": "valentine-gallery-2",
       "description": "A placeholder image for the valentine's gallery.",
-      "imageUrl": "/photo3.jfif",
+      "imageUrl": "/photoz3.jpg",
       "imageHint": "happy couple"
     },
     {
       "id": "valentine-gallery-3",
       "description": "A placeholder image for the valentine's gallery.",
-      "imageUrl": "/photo4.jfif",
+      "imageUrl": "/photoz4.jpg",
       "imageHint": "couple love"
     },
     {
       "id": "valentine-gallery-4",
       "description": "A placeholder image for the valentine's gallery.",
-      "imageUrl": "/photo5.jfif",
+      "imageUrl": "/photoz5.jpg",
       "imageHint": "couple hands"
     }
   ]
