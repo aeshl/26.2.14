@@ -1,0 +1,34 @@
+{
+  "placeholderImages": [
+    {
+      "id": "valentine-photo",
+      "description": "A placeholder image for the user's uploaded photo for their valentine.",
+      "imageUrl": "/photoz1.jpg",
+      "imageHint": "couple portrait"
+    },
+    {
+      "id": "valentine-gallery-1",
+      "description": "A placeholder image for the valentine's gallery.",
+      "imageUrl": "/photo2.jfif",
+      "imageHint": "couple silhouette"
+    },
+    {
+      "id": "valentine-gallery-2",
+      "description": "A placeholder image for the valentine's gallery.",
+      "imageUrl": "/photo3.jfif",
+      "imageHint": "happy couple"
+    },
+    {
+      "id": "valentine-gallery-3",
+      "description": "A placeholder image for the valentine's gallery.",
+      "imageUrl": "/photo4.jfif",
+      "imageHint": "couple love"
+    },
+    {
+      "id": "valentine-gallery-4",
+      "description": "A placeholder image for the valentine's gallery.",
+      "imageUrl": "/photo5.jfif",
+      "imageHint": "couple hands"
+    }
+  ]
+}
